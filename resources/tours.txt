@@ -1,0 +1,5 @@
+Tour Volcano;Osorno;5.0;30000;Privado;Pago directo del cliente;Naturaleza;Tour de expedición hacia el volcán Osorno
+Tour del Lago;Puerto Varas;3.0;20000;SERNATUR;Programa de turismo social;Naturaleza;Experiencias alrededor del lago Llanquihue
+Tour Comida Austral;Frutillar;4.0;10000;Caja de compensación;Beneficio para afiliados;Gastronomía;Recorridos relacionados con la comida local
+Tour del Folclore;Puerto Montt;3.5;13000;Privado;Pago directo del cliente;Cultura;Experiencias de tradiciones, folclore, música y artesanías
+Tour de la Naturaleza;Puerto Montt;4.5;15000;SERNATUR;Programa de turismo social;Naturaleza;Recorridos por parques y reservas naturales nacionales
